@@ -59,7 +59,7 @@ analytical balance, balance brush, DI water
     * Then, shake the flask vigorously so that air dissolves in the solution.
     * The colour will change to blue and will fade back to colourless over about 30 seconds.
 
-# Physical and Chemical Change: 
+## Physical and Chemical Change: 
 1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
 1. Collect 50mL of DI water into graduated cylinder.
 1. Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
