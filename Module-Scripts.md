@@ -60,64 +60,25 @@ analytical balance, balance brush, DI water
 *** The colour will change to blue and will fade back to colourless over about 30 seconds.
 
 ## Physical and Chemical Change: 
-1. 1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
-1. 1. Collect 50mL of DI water into graduated cylinder.
-1. 1. Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
-1. 1. Fold up sugar in weigh paper and add to empty beaker. Pour in 50mL water into beaker.
-1. 1. Stir with glass rod. Solution is clear and transparent.
-1. 1. Student is prompted with question: Is this a chemical change? Yes or no?
+1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
+1. Collect 50mL of DI water into graduated cylinder.
+1. Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
+1. Fold up sugar in weigh paper and add to empty beaker. Pour in 50mL water into beaker.
+1. Stir with glass rod. Solution is clear and transparent.
+1. Student is prompted with question: Is this a chemical change? Yes or no?
 
-1. 1. Gather 1 250mL beaker, 1 glass stir rod, 2 volumetric pipettes. Stock Containers of CrCl3, NaOH, and H2O2. 
-1. 1. Weigh out 2g of CrCl3 (Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
-1. 1. Set up 2 volumetric pipettes with a bulb on top.
-1. 1. Draw up 25mL of NaOH (clear, transparent liquid) stock solution and place into beaker.
-1. 1. Mix with a glass stir rod. Color changes forming green solid clumps and the liquid is light green tinted.
-1. 1. Draw up 25mL of H2O2 stock solution in a new volumetric pipette and transfer into the beaker. Mix with a glass stir rod. Color changes from green to dark blue with fizzy bubbles on top.
-1. 1. Student is prompted with a question: Is this a chemical change? Yes or no?
-1. 1. Student places the beaker of solution on a hot plate. Student turns the dial to ON, level 3 on the hot plate. Liquid slowly boils and vapor comes off top of the beaker. 
-1. 1. Student is prompted with a question: Is this a chemical change? Yes or no?
-
-
+1. Gather 1 250mL beaker, 1 glass stir rod, 2 volumetric pipettes. Stock Containers of CrCl3, NaOH, and H2O2. 
+1. Weigh out 2g of CrCl3 (Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
+1. Set up 2 volumetric pipettes with a bulb on top.
+1. Draw up 25mL of NaOH (clear, transparent liquid) stock solution and place into beaker.
+1. Mix with a glass stir rod. Color changes forming green solid clumps and the liquid is light green tinted.
+1. Draw up 25mL of H2O2 stock solution in a new volumetric pipette and transfer into the beaker. Mix with a glass stir rod. Color changes from green to dark blue with fizzy bubbles on top.
+1. Student is prompted with a question: Is this a chemical change? Yes or no?
+1. Student places the beaker of solution on a hot plate. Student turns the dial to ON, level 3 on the hot plate. Liquid slowly boils and vapor comes off top of the beaker. 
+1. Student is prompted with a question: Is this a chemical change? Yes or no?
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Extra Notes:
+# Extra Notes:
 Spatula scoopula pipet stirring rods 
 Salt solution, mix nacl and water copper sulfate will be blue can do dilutions with volumetric glassware
 
@@ -131,67 +92,67 @@ Wipe with paper towel drain to mark
  
 
 Recognizing a chemical change: 
-Do a bunch of mini experiments and see if they are chemical or physical
-Mixing an acid and a base.
-Litmus is an acid/base indicator 
-Use red/blue litmus paper
-Piece of red litmus paper will turn blue when a base is applied (pH 7-14)
-Piece of blue litmus paper will turn red when an acid is applied (pH 0-7)
+* Do a bunch of mini experiments and see if they are chemical or physical
+* Mixing an acid and a base.
+* Litmus is an acid/base indicator 
+* Use red/blue litmus paper
+* Piece of red litmus paper will turn blue when a base is applied (pH 7-14)
+* Piece of blue litmus paper will turn red when an acid is applied (pH 0-7)
 
 
 
 
 Extra notes on labster (iGNORE):
-Biosafety Objectives
-Understand how a Biosafety containment level III laboratory is constructed (e.g. air flow and pressure control)
-Understand the basic safety rules of a Biosafety containment level III laboratory (e.g. use of safety equipment)
-Handle microorganisms in a Biosafety containment level III laboratory
-Understand the concept of fumigation and how this is executed within a microbiological safety cabinet.
+* Biosafety Objectives
+* Understand how a Biosafety containment level III laboratory is constructed (e.g. air flow and pressure control)
+* Understand the basic safety rules of a Biosafety containment level III laboratory (e.g. use of safety equipment)
+* Handle microorganisms in a Biosafety containment level III laboratory
+* Understand the concept of fumigation and how this is executed within a microbiological safety cabinet.
 
 Distillation Apparatus
 
-Understand the basic steps of performing a distillation
-Recognize the two main phase changes in a distillation: evaporation and condensation
-Relate the specific parts of a simple benchtop distillation system to their roles played in distillation
-Describe the uses of vacuum distillation
-Identify the correct placement of the thermometer for reliable temperature readings
-Explain the importance of the cooling water system
-Describe the link between the setup of the cooling water system and thermal shock
+* Understand the basic steps of performing a distillation
+* Recognize the two main phase changes in a distillation: evaporation and condensation
+* Relate the specific parts of a simple benchtop distillation system to their roles played in distillation
+* Describe the uses of vacuum distillation
+* Identify the correct placement of the thermometer for reliable temperature readings
+* Explain the importance of the cooling water system
+* Describe the link between the setup of the cooling water system and thermal shock
 
 Chemistry Safety Hazard Symbols
-Interpret the hazard symbols associated with different chemicals
-Locate the hazard symbols on the bottle or container
-Apply hazard identification skills to safe working practice in the laboratory
-Locate important information in a safety data sheet
+* Interpret the hazard symbols associated with different chemicals
+* Locate the hazard symbols on the bottle or container
+* Apply hazard identification skills to safe working practice in the laboratory
+* Locate important information in a safety data sheet
 
 
 Matter and Phase CHanges
-Explain solid, liquid, and gas states in terms of particle interaction and bonding energy
-Describe and explain the characteristics of a phase change
-Read a phase diagram and explain each region
-Interpret a heating curve of a given substance
-Explain the difference between a heating curve and a phase diagram, and the difference between specific heat and latent heat
-Understand the basic steps of performing a distillation
-Distinguish between physical and chemical properties of matter and classify changes of matter as physical or chemical
-Name the main phase changes: boiling, evaporation, freezing, melting, and sublimation
+* Explain solid, liquid, and gas states in terms of particle interaction and bonding energy
+* Describe and explain the characteristics of a phase change
+* Read a phase diagram and explain each region
+* Interpret a heating curve of a given substance
+* Explain the difference between a heating curve and a phase diagram, and the difference between specific heat and latent heat
+* Understand the basic steps of performing a distillation
+* Distinguish between physical and chemical properties of matter and classify changes of matter as physical or chemical
+* Name the main phase changes: boiling, evaporation, freezing, melting, and sublimation
 
 
 Physical and Chemical Changes
-Distinguish physical and chemical changes 
-Classify changes as physical or chemical
+* Distinguish physical and chemical changes 
+* Classify changes as physical or chemical
 
 
 Define what a physical and chemical property is.
-Identify and recall examples of physical and chemical properties.
-Classify different properties as either physical or chemical.
+* Identify and recall examples of physical and chemical properties.
+* Classify different properties as either physical or chemical.
 
 
 Density of Liquids: measurement and error 
-Understand the concepts of accuracy, precision, random error and systematic error and how they apply to lab measurements and results
-Learn how to properly measure and dispense liquids using graduated pipets and burets
-Learn proper use of analytical and top loading balances
-Understand that results of an experiment must be repeatable.
-Understand the relationship between solute concentration and solution density
+* Understand the concepts of accuracy, precision, random error and systematic error and how they apply to lab measurements and results
+* Learn how to properly measure and dispense liquids using graduated pipets and burets
+* Learn proper use of analytical and top loading balances
+* Understand that results of an experiment must be repeatable.
+* Understand the relationship between solute concentration and solution density
 
 Explanations for reading buret curve, and basic calculations
  
