@@ -1,8 +1,8 @@
 This page contains the step by steps for each learning module:
 
 
-Glassware Module
-Put on PPE - Personal protective equipment
+# Glassware Module
+* Put on PPE - Personal protective equipment
 Put on lab coat and safety goggles.
 Chemical resistant gloves
 Closed-toed shoes 
@@ -71,7 +71,9 @@ Remove gloves and wash hands thoroughly.
 
 
 
-Chemical Change Module
+# Chemical Change Module
+
+
 Color changing 
 Methylene Blue experiment 
 Overview
