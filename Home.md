@@ -16,3 +16,22 @@ The following are essential links:
 * Chemistry Trainer design architecture
 * Virtual Reality headset installation and deployment instructions.
 * Team User Accounts and details.
+
+The following are the team faculty participants with contact information:
+
+* Steve Cutchin Boise State University [stevencutchin@boisestate.edu](mailto:stevencutchin@boisestate.edu)
+* Shalini Ramachandran Loyola Marymount University [shalini.ramachandran@lmu.edu](mailto:Shalini.Ramachandran@lmu.edu)
+* Sheree Fu CalState Los Angeles sfu7@calstatela.edu
+* Rebecca Megan Broyer University of Southern California [rebecca.broyer@usc.edu](mailto:rebecca.broyer@usc.edu)
+* Cecilia Lopez Chapman University ceclopez@chapman.edu
+* Erika Patel University of Southern California [patall@rossier.usc.edu](mailto:patall@rossier.usc.edu)
+
+The following are the team student participants with contact information:
+
+* Rezvan Joshaghani Boise State University
+* Ryeland Ellison Boise State University
+* Joshua Thomas Boise State University
+* Skarlet Williams Boise State University
+* Yanyan University of Southern California
+
+
