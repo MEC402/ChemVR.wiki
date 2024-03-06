@@ -28,6 +28,9 @@ Individual jumpto links
 * Glassware Module
 * Chemical Change Module
 
+## VR Instructions
+
+* [HowTo Start] instructions on how to enter and launch the modules in a VR headset.
 
 ## Essential Links
 
