@@ -19,6 +19,15 @@ These will all be built in the same Unity Project and each be a different Unity 
 There will be a entrance menu to choose the training session to complete.
 Remember all levels will be linked to record user data to an external database for review of activity in session.
 
+## Module Scripts
+
+The scripts for each module can be found in [[Module Scripts]].
+Individual jumpto links
+
+* Glove Hygiene
+* Glassware Module
+* Chemical Change Module
+
 
 ## Essential Links
 
