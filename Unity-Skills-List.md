@@ -1,4 +1,4 @@
-##The following are a list of core skills students need to know about Unity to Complete the Chem XR project
+## The following are a list of core skills students need to know about Unity to Complete the Chem XR project
 
 
 * Install and start the Unity Gaming engine.
