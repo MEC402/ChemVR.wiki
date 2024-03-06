@@ -40,24 +40,24 @@ analytical balance, balance brush, DI water
 # Chemical Change Module
 
 * Color changing 
-* * Methylene Blue experiment 
-** Overview
-*** Use methylene blue in a reaction to change color from clear to blue and vice versa
-*** Methylene blue can change colors when mixed with glucose, and shaking the solution
-** Ingredients
-*** Potassium hydroxide, 8 g
-*** Glucose, 10 g
-*** Methylene blue, 0.05 g
-*** Ethanol, 50 mL
-** Procedures
-*** Make a solution of 0.05 g of methylene blue in 50 cm of 0.1% ethanol
-*** Weigh 8 g of potassium hydroxide into flask
-*** Add 300 mL of water and 10 g of glucose and swirl until it is homogenous and solids are dissolved 
-*** Add ~5 mL of the methylene blue solution
-*** The blue solution should then turn clear 
-*** Add stopper
-*** Then, shake the flask vigorously so that air dissolves in the solution.
-*** The colour will change to blue and will fade back to colourless over about 30 seconds.
+  * Methylene Blue experiment 
+  * Overview
+    * Use methylene blue in a reaction to change color from clear to blue and vice versa
+    * Methylene blue can change colors when mixed with glucose, and shaking the solution
+  * Ingredients
+    * Potassium hydroxide, 8 g
+    * Glucose, 10 g
+    * Methylene blue, 0.05 g
+    * Ethanol, 50 mL
+  * Procedures
+    * Make a solution of 0.05 g of methylene blue in 50 cm of 0.1% ethanol
+    * Weigh 8 g of potassium hydroxide into flask
+    * Add 300 mL of water and 10 g of glucose and swirl until it is homogenous and solids are dissolved 
+    * Add ~5 mL of the methylene blue solution
+    * The blue solution should then turn clear 
+    * Add stopper
+    * Then, shake the flask vigorously so that air dissolves in the solution.
+    * The colour will change to blue and will fade back to colourless over about 30 seconds.
 
 ## Physical and Chemical Change: 
 1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
