@@ -8,6 +8,14 @@ The codebase is based off of a past Unity Glove Hygiene training environment bui
 
 In this Unity project their are three different training environments
 
+* Glove hygiene training.
+* Glassware identification training
+* Chemical change identification training
+
+These will all be built in the same Unity Project and each be a different Unity level within the same Virtual Environment.
+There will be a entrance menu to choose the training session to complete.
+Remember all levels will be linked to record user data to an external database for review of activity in session.
+
 
 ## The following are essential links:
 
