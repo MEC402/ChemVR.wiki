@@ -13,7 +13,7 @@ In this Unity project their are three different training environments
 
 * https://cs.boisestate.edu/~scutchin/chemvr/
 * [[IRB Documents]]
-* Unity Skills List
+* [[Unity Skills List]]
 * Chemistry Trainer design architecture
 * Virtual Reality headset installation and deployment instructions.
 * Team User Accounts and details.
