@@ -1,14 +1,13 @@
-# Welcome to the ChemVR wiki!
+# Chemistry XR Training
 
-
-## Chemistry XR Training
+Welcome to the ChemVR wiki!
 
 This is the Wiki for the Chemistry XR Undergraduate Training Virtual Environments system.
 
 This is a Unity based extended reality chemistry training virtual environment system.
 The codebase is based off of a past Unity Glove Hygiene training environment built mostly by Kenny Miller as an undergraduate at Boise State University.
 
-### Training Environments
+## Training Environments
 
 In this Unity project there are three different training environments
 
