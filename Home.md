@@ -8,7 +8,7 @@ The codebase is based off of a past Unity Glove Hygiene training environment bui
 
 ### Training Environments
 
-In this Unity project their are three different training environments
+In this Unity project there are three different training environments
 
 * Glove hygiene training.
 * Glassware identification training
