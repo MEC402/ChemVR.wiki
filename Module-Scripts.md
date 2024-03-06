@@ -3,114 +3,79 @@ This page contains the step by steps for each learning module:
 
 # Glassware Module
 * Put on PPE - Personal protective equipment
-Put on lab coat and safety goggles.
-Chemical resistant gloves
-Closed-toed shoes 
-If applicable, tie your hair back
-Gather materials for the lab.
-3 250mLvolumetric flasks, 1 graduated cylinder 100mL, 1 glass stir rod, 1 volumetric pipette 10mL, small weigh boat with paper, 1 scoopula, copper sulfate, paper towels
-Inspect the glassware for cracks, chips. 
-Look for the following instruments in the lab.
+* Put on lab coat and safety goggles.
+* Chemical resistant gloves
+* Closed-toed shoes 
+* If applicable, tie your hair back
+* Gather materials for the lab.
+* 3 250mLvolumetric flasks, 1 graduated cylinder 100mL, 1 glass stir rod, 1 volumetric pipette 10mL, small weigh boat with paper, 1 scoopula, copper sulfate, paper towels
+* Inspect the glassware for cracks, chips. 
+* Look for the following instruments in the lab.
 analytical balance, balance brush, DI water
-Turn on the analytical balance and allow it to stabilize (teeters between 0.000 and 0.010 then goes down to 0.000g).
-Show small weigh boat and weigh paper, next to large size weigh boat and weigh paper. Students have to select the smaller weigh boat to proceed.  Place small weighing boat on scale, then place weight paper inside the boat. 
-Press button the balance to change from milligrams to grams 
-Press the tare button to reset the balance to 0.000g with the small weighing boat.
-Open the jar of BLUE powdery chemical (copper sulfate). Use scoopula to transfer powder in small amounts, tracking the mass. Stop at 1.500 g. Close container.
-Pour the blue solid chemical in the weigh boat into a 250 ml flask. 
-Clean off balance with a brush and turn off.
-Bring a graduated cylinder over to the DI water. Fill until the meniscus (bottom of the curve) is at 50mL. Show the student clicking closer on the graduated cylinder in order to check the meniscus level is at 50mL. Must confirm at the correct volume. in order to proceed.
-Bring the copper sulfate and DI water back to your hood.
-Open the hood and then Lower the hood to a working height. 
-Set up a volumetric pipette with a bulb top. Draw up water to more than the correct amount (50mL total, can do multiple draws of liquid to get to 50mL) Push out excess water to get to the correct amount. Touch the excess drip on the side of the glass and Wipe the tip with a folded paper towel.
-Do not squeeze out excess liquid. Show the volumetric pipette with a very small drop of water still left inside and put it back down.
-Mix copper sulfate and water with the glass stir rod and write down any chemical changes in your notebook. Students can write whatever they want but ideal is: IT SHOULD LOOK TRANSPARENT AND LIGHT BLUE.
-Dilutions: Line up 3 volumetric flasks. Fill each flask with 15mL of the blue fluid using the volumetric pipette.
-Fill flasks with 25mL, 35mL, 45mL water and observe changes.
+* Turn on the analytical balance and allow it to stabilize (teeters between 0.000 and 0.010 then goes down to 0.000g).
+* Show small weigh boat and weigh paper, next to large size weigh boat and weigh paper. Students have to select the smaller weigh boat to proceed.  Place small weighing boat on scale, then place weight paper inside the boat. 
+* Press button the balance to change from milligrams to grams 
+* Press the tare button to reset the balance to 0.000g with the small weighing boat.
+* Open the jar of BLUE powdery chemical (copper sulfate). Use scoopula to transfer powder in small amounts, tracking the mass. Stop at 1.500 g. Close container.
+* Pour the blue solid chemical in the weigh boat into a 250 ml flask. 
+* Clean off balance with a brush and turn off.
+* Bring a graduated cylinder over to the DI water. Fill until the meniscus (bottom of the curve) is at 50mL. Show the student clicking closer on the graduated cylinder in order to check the meniscus level is at 50mL. Must confirm at the correct volume. in order to proceed.
+* Bring the copper sulfate and DI water back to your hood.
+* Open the hood and then Lower the hood to a working height. 
+* Set up a volumetric pipette with a bulb top. Draw up water to more than the correct amount (50mL total, can do multiple draws of liquid to get to 50mL) Push out excess water to get to the correct amount. Touch the excess drip on the side of the glass and Wipe the tip with a folded paper towel.
+* Do not squeeze out excess liquid. Show the volumetric pipette with a very small drop of water still left inside and put it back down.
+* Mix copper sulfate and water with the glass stir rod and write down any chemical changes in your notebook. Students can write whatever they want but ideal is: IT SHOULD LOOK TRANSPARENT AND LIGHT BLUE.
+* Dilutions: Line up 3 volumetric flasks. Fill each flask with 15mL of the blue fluid using the volumetric pipette.
+* Fill flasks with 25mL, 35mL, 45mL water and observe changes.
 25mL is slightly lighter in color than the original. 35mL is lighter than 25mL. 45mL is lighter than 35mL.
-Pre-rinse with tap water 
-Wash with soapy water to remove any residues.  
-Use a brush to scribe the insides of the glassware.
-Rinse with DI water bottle.
-Invert the glassware to allow excess water to drain out
-Put it back in the original places, Designated places protected from dust and contaminants.
-Remove gloves and wash hands thoroughly.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* Pre-rinse with tap water 
+* Wash with soapy water to remove any residues.  
+* Use a brush to scribe the insides of the glassware.
+* Rinse with DI water bottle.
+* Invert the glassware to allow excess water to drain out
+* Put it back in the original places, Designated places protected from dust and contaminants.
+* Remove gloves and wash hands thoroughly.
 
 
 # Chemical Change Module
 
+* Color changing 
+** Methylene Blue experiment 
+** Overview
+*** Use methylene blue in a reaction to change color from clear to blue and vice versa
+*** Methylene blue can change colors when mixed with glucose, and shaking the solution
+** Ingredients
+*** Potassium hydroxide, 8 g
+*** Glucose, 10 g
+*** Methylene blue, 0.05 g
+*** Ethanol, 50 mL
+** Procedures
+*** Make a solution of 0.05 g of methylene blue in 50 cm of 0.1% ethanol
+*** Weigh 8 g of potassium hydroxide into flask
+*** Add 300 mL of water and 10 g of glucose and swirl until it is homogenous and solids are dissolved 
+*** Add ~5 mL of the methylene blue solution
+*** The blue solution should then turn clear 
+*** Add stopper
+*** Then, shake the flask vigorously so that air dissolves in the solution.
+*** The colour will change to blue and will fade back to colourless over about 30 seconds.
 
-Color changing 
-Methylene Blue experiment 
-Overview
-Use methylene blue in a reaction to change color from clear to blue and vice versa
-Methylene blue can change colors when mixed with glucose, and shaking the solution
-Ingredients
-Potassium hydroxide, 8 g
-Glucose, 10 g
-Methylene blue, 0.05 g
-Ethanol, 50 mL
-Procedures
-Make a solution of 0.05 g of methylene blue in 50 cm of 0.1% ethanol
-Weigh 8 g of potassium hydroxide into flask
-Add 300 mL of water and 10 g of glucose and swirl until it is homogenous and solids are dissolved 
-Add ~5 mL of the methylene blue solution
-The blue solution should then turn clear 
-Add stopper
-Then, shake the flask vigorously so that air dissolves in the solution.
-The colour will change to blue and will fade back to colourless over about 30 seconds.
+## Physical and Chemical Change: 
+1. 1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
+1. 1. Collect 50mL of DI water into graduated cylinder.
+1. 1. Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
+1. 1. Fold up sugar in weigh paper and add to empty beaker. Pour in 50mL water into beaker.
+1. 1. Stir with glass rod. Solution is clear and transparent.
+1. 1. Student is prompted with question: Is this a chemical change? Yes or no?
 
-Physical and Chemical Change: 
-Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
-Collect 50mL of DI water into graduated cylinder.
-Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
-Fold up sugar in weigh paper and add to empty beaker. Pour in 50mL water into beaker.
-Stir with glass rod. Solution is clear and transparent.
-Student is prompted with question: Is this a chemical change? Yes or no?
-
-Gather 1 250mL beaker, 1 glass stir rod, 2 volumetric pipettes. Stock Containers of CrCl3, NaOH, and H2O2. 
-Weigh out 2g of CrCl3 (Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
-Set up 2 volumetric pipettes with a bulb on top.
-Draw up 25mL of NaOH (clear, transparent liquid) stock solution and place into beaker.
-Mix with a glass stir rod. Color changes forming green solid clumps and the liquid is light green tinted.
-Draw up 25mL of H2O2 stock solution in a new volumetric pipette and transfer into the beaker. Mix with a glass stir rod. Color changes from green to dark blue with fizzy bubbles on top.
-Student is prompted with a question: Is this a chemical change? Yes or no?
-Student places the beaker of solution on a hot plate. Student turns the dial to ON, level 3 on the hot plate. Liquid slowly boils and vapor comes off top of the beaker. 
-Student is prompted with a question: Is this a chemical change? Yes or no?
+1. 1. Gather 1 250mL beaker, 1 glass stir rod, 2 volumetric pipettes. Stock Containers of CrCl3, NaOH, and H2O2. 
+1. 1. Weigh out 2g of CrCl3 (Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
+1. 1. Set up 2 volumetric pipettes with a bulb on top.
+1. 1. Draw up 25mL of NaOH (clear, transparent liquid) stock solution and place into beaker.
+1. 1. Mix with a glass stir rod. Color changes forming green solid clumps and the liquid is light green tinted.
+1. 1. Draw up 25mL of H2O2 stock solution in a new volumetric pipette and transfer into the beaker. Mix with a glass stir rod. Color changes from green to dark blue with fizzy bubbles on top.
+1. 1. Student is prompted with a question: Is this a chemical change? Yes or no?
+1. 1. Student places the beaker of solution on a hot plate. Student turns the dial to ON, level 3 on the hot plate. Liquid slowly boils and vapor comes off top of the beaker. 
+1. 1. Student is prompted with a question: Is this a chemical change? Yes or no?
 
 
 
