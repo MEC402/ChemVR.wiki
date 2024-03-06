@@ -39,7 +39,7 @@ Individual jumpto links
 * https://cs.boisestate.edu/~scutchin/chemvr/
 * [[IRB Documents]]
 * [[Unity Skills List]]
-* Chemistry Trainer design architecture
+* [[Chemistry Trainer design architecture]]
 * Virtual Reality headset installation and deployment instructions.
 * Team User Accounts and details.
 * Videos by USC students, need permissions: https://drive.google.com/drive/u/1/folders/0AF9Z6_-YMnx-Uk9PVA
