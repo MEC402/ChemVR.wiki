@@ -6,6 +6,8 @@
 This is a Unity based extended reality chemistry training virtual environment system.
 The codebase is based off of a past Unity Glove Hygiene training environment built mostly by Kenny Miller as an undergraduate at Boise State University.
 
+### Training Environments
+
 In this Unity project their are three different training environments
 
 * Glove hygiene training.
