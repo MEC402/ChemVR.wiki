@@ -3,31 +3,31 @@ This page contains the step by steps for each learning module:
 
 # Glassware Module
 * Put on PPE - Personal protective equipment
-* Put on lab coat and safety goggles.
-* Chemical resistant gloves
-* Closed-toed shoes 
-* If applicable, tie your hair back
+  * Put on lab coat and safety goggles.
+  * Chemical resistant gloves
+  * Closed-toed shoes 
+  * If applicable, tie your hair back
 * Gather materials for the lab.
-* 3 250mLvolumetric flasks, 1 graduated cylinder 100mL, 1 glass stir rod, 1 volumetric pipette 10mL, small weigh boat with paper, 1 scoopula, copper sulfate, paper towels
-* Inspect the glassware for cracks, chips. 
+  * 3 250mLvolumetric flasks, 1 graduated cylinder 100mL, 1 glass stir rod, 1 volumetric pipette 10mL, small weigh boat with paper, 1 scoopula, copper sulfate, paper towels
+  * Inspect the glassware for cracks, chips. 
 * Look for the following instruments in the lab.
-analytical balance, balance brush, DI water
+  * analytical balance, balance brush, DI water
 * Turn on the analytical balance and allow it to stabilize (teeters between 0.000 and 0.010 then goes down to 0.000g).
 * Show small weigh boat and weigh paper, next to large size weigh boat and weigh paper. Students have to select the smaller weigh boat to proceed.  Place small weighing boat on scale, then place weight paper inside the boat. 
 * Press button the balance to change from milligrams to grams 
 * Press the tare button to reset the balance to 0.000g with the small weighing boat.
 * Open the jar of BLUE powdery chemical (copper sulfate). Use scoopula to transfer powder in small amounts, tracking the mass. Stop at 1.500 g. Close container.
 * Pour the blue solid chemical in the weigh boat into a 250 ml flask. 
-* Clean off balance with a brush and turn off.
+  * Clean off balance with a brush and turn off.
 * Bring a graduated cylinder over to the DI water. Fill until the meniscus (bottom of the curve) is at 50mL. Show the student clicking closer on the graduated cylinder in order to check the meniscus level is at 50mL. Must confirm at the correct volume. in order to proceed.
 * Bring the copper sulfate and DI water back to your hood.
 * Open the hood and then Lower the hood to a working height. 
 * Set up a volumetric pipette with a bulb top. Draw up water to more than the correct amount (50mL total, can do multiple draws of liquid to get to 50mL) Push out excess water to get to the correct amount. Touch the excess drip on the side of the glass and Wipe the tip with a folded paper towel.
-* Do not squeeze out excess liquid. Show the volumetric pipette with a very small drop of water still left inside and put it back down.
+  * Do not squeeze out excess liquid. Show the volumetric pipette with a very small drop of water still left inside and put it back down.
 * Mix copper sulfate and water with the glass stir rod and write down any chemical changes in your notebook. Students can write whatever they want but ideal is: IT SHOULD LOOK TRANSPARENT AND LIGHT BLUE.
 * Dilutions: Line up 3 volumetric flasks. Fill each flask with 15mL of the blue fluid using the volumetric pipette.
 * Fill flasks with 25mL, 35mL, 45mL water and observe changes.
-25mL is slightly lighter in color than the original. 35mL is lighter than 25mL. 45mL is lighter than 35mL.
+  * 25mL is slightly lighter in color than the original. 35mL is lighter than 25mL. 45mL is lighter than 35mL.
 * Pre-rinse with tap water 
 * Wash with soapy water to remove any residues.  
 * Use a brush to scribe the insides of the glassware.
