@@ -11,7 +11,7 @@ In this Unity project their are 3
 The following are essential links:
 
 * https://cs.boisestate.edu/~scutchin/chemvr/
-* IRB Documents
+* [[IRB Documents]]
 * Unity Skills List
 * Chemistry Trainer design architecture
 * Virtual Reality headset installation and deployment instructions.
