@@ -24,9 +24,9 @@ Remember all levels will be linked to record user data to an external database f
 The scripts for each module can be found in [[Module Scripts]].
 Individual jumpto links
 
-* Glove Hygiene
-* Glassware Module
-* Chemical Change Module
+* [Glove Hygiene](https://github.com/MEC402/ChemVR/wiki/Module-Scripts#glove-hygiene)
+* [Glassware Module](https://github.com/MEC402/ChemVR/wiki/Module-Scripts#glassware-module)
+* [Chemical Change Module](https://github.com/MEC402/ChemVR/wiki/Module-Scripts#chemical-change)
 
 ## VR Instructions
 
