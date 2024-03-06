@@ -18,7 +18,8 @@
 * Project_proposal_short_description.pdf - a description of the project from the proposal.
 * USC_IRB_full_UP-23-01010.pdf - the complete USC IRB proposal in USC format.
 
-
+These documents are available in this google folder:
+https://drive.google.com/drive/folders/1mHCmgxS7eeBEynaitLxbp-t5-3BLFjF9?usp=drive_link
 
 ## The Human Subjects part of the project consists of the following work:
 
