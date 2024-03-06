@@ -40,7 +40,7 @@ analytical balance, balance brush, DI water
 # Chemical Change Module
 
 * Color changing 
-** Methylene Blue experiment 
+* * Methylene Blue experiment 
 ** Overview
 *** Use methylene blue in a reaction to change color from clear to blue and vice versa
 *** Methylene blue can change colors when mixed with glucose, and shaking the solution
