@@ -29,7 +29,7 @@ The following documents are needed for approval by the Institutional Review Boar
 
 The following is the checklist of what is needed to complete the BSU IRB process:
 
-* All participants who will interact with human subjects must complete BSU Citi training.
+[] All participants who will interact with human subjects must complete BSU Citi training.
 * Required USC IRB documents must be placed in Boise State Templates.
 * Required CalStateLA IRB documents must be placed in Boise State Templates.
 * BSU InfoEd form must be filled out and needed files uploaded.
