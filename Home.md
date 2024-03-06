@@ -1,14 +1,15 @@
-Welcome to the ChemVR wiki!
+# Welcome to the ChemVR wiki!
 
 
-This is the Wiki for the Chemistry XR Undergraduate Training Virtual Environments system.
+## This is the Wiki for the Chemistry XR Undergraduate Training Virtual Environments system.
 
 This is a Unity based extended reality chemistry training virtual environment system.
 The codebase is based off of a past Unity Glove Hygiene training environment built mostly by Kenny Miller as an undergraduate at Boise State University.
 
-In this Unity project their are 3 
+In this Unity project their are three different training environments
 
-The following are essential links:
+
+## The following are essential links:
 
 * https://cs.boisestate.edu/~scutchin/chemvr/
 * [[IRB Documents]]
@@ -17,7 +18,7 @@ The following are essential links:
 * Virtual Reality headset installation and deployment instructions.
 * Team User Accounts and details.
 
-The following are the team faculty participants with contact information:
+## The following are the team faculty participants with contact information:
 
 * Steve Cutchin Boise State University [stevencutchin@boisestate.edu](mailto:stevencutchin@boisestate.edu)
 * Shalini Ramachandran Loyola Marymount University [shalini.ramachandran@lmu.edu](mailto:Shalini.Ramachandran@lmu.edu)
@@ -26,7 +27,7 @@ The following are the team faculty participants with contact information:
 * Cecilia Lopez Chapman University ceclopez@chapman.edu
 * Erika Patel University of Southern California [patall@rossier.usc.edu](mailto:patall@rossier.usc.edu)
 
-The following are the team student participants with contact information:
+## The following are the team student participants with contact information:
 
 * Rezvan Joshaghani Boise State University
 * Ryeland Ellison Boise State University
