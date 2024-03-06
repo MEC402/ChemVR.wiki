@@ -43,6 +43,7 @@ Individual jumpto links
 * Virtual Reality headset installation and deployment instructions.
 * Team User Accounts and details.
 * Videos by USC students, need permissions: https://drive.google.com/drive/u/1/folders/0AF9Z6_-YMnx-Uk9PVA
+* [The Blue Bottle Experiment](https://edu.rsc.org/experiments/the-blue-bottle-experiment/729.article)
 
 ## Faculty
 
