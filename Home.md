@@ -30,7 +30,7 @@ Individual jumpto links
 
 ## VR Instructions
 
-* [HowTo Start] instructions on how to enter and launch the modules in a VR headset.
+* [[HowTo Start]] instructions on how to enter and launch the modules in a VR headset.
 
 ## Essential Links
 
