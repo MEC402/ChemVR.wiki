@@ -4,12 +4,12 @@ Welcome to the Virtual Reality Chemistry trainer program.  You will be using an 
 
 To complete the experiment you need to complete the three primary steps:
 
-# Powerup the Oculus Headset, put it on and adjust it to your head.
-# Launch the Chemistry App trainer from the App bar at the bottom of the primary screen.
-# Follow the instructions in the Chemistry Trainer and complete the Glove Hygiene experiment.
-# Exit the App and shutdown the headset to return it to the Library.
+1. Powerup the Oculus Headset, put it on and adjust it to your head.
+2. Launch the Chemistry App trainer from the App bar at the bottom of the primary screen.
+3. Follow the instructions in the Chemistry Trainer and complete the Glove Hygiene experiment.
+4. Exit the App and shutdown the headset to return it to the Library.
 
-How To Use the Headset
+## Powerup the Headset
 
 * Basic instruction to components of the headset.
 * Establishing the Guardian
@@ -17,11 +17,11 @@ How To Use the Headset
 * 
 
 
-How to Launch the In Headset App
+## Launch the Chemistry App
 
 From the dashboard the ChemVR application should be directly visible to launch. Use the hand controller to point at the App and launch it.
 
 
-How to Charge the Headset
+## Complete the Chemistry App Glove Hygiene experiment.
 
-How to turn off the Headset
+## Exit the app and shutdown the headset
