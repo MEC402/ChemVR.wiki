@@ -1,7 +1,7 @@
 Introduction
 
-Welcome to the Virtual Reality Chemistry trainer program.  You will be using an Oculus Quest Headset to complete a simple chemistry laboratory training exercise. This document presents a simple introduction on how to get started with the headset and complete the exercise.
 <img style="float: right;" src="https://github.com/MEC402/ChemVR/assets/10590011/d7f278d5-a1f3-4234-9b51-7da0cf59a538" width="160">
+Welcome to the Virtual Reality Chemistry trainer program.  You will be using an Oculus Quest Headset to complete a simple chemistry laboratory training exercise. This document presents a simple introduction on how to get started with the headset and complete the exercise.
 
 To perform the training exercise you will need to complete the four things:
 
