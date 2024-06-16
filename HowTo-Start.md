@@ -23,7 +23,7 @@ In order to comfortably use the headset for training you need to do the followin
 * * You can use the wrist straps on the hand controllers to hang them from your wrists if you like.
 * Turn on the headset and put it on your head and adjust the headstrap to fit.
 * * the power button is on the right side of the headset and the volume control is on the bottom of the headset.
-* Establishing the Guardian
+* Establish the guardian - the Oculus uses a **Guardian** system that establishes a safe working space around the user.  It is simplest to use the stationary boundary in a seated position.
 
 For an introductory video of how to configure the headset you can see the Oculus Headset launch instructions at this link: [USC Faculty Guide to Meta Quest 2](https://www.youtube.com/watch?v=W_TP7IdUqQU)
 
