@@ -14,7 +14,7 @@ To perform the training exercise you will need to complete the four things:
 
 The headset you got from the library should come turned off and have a wearable headset and two hand controllers.
 The headset and hand controllers should be fully charged and ready for use.
-![353758784_831763108513531_8431478302700963582_n](https://github.com/MEC402/ChemVR/assets/10590011/d2264a75-9c94-479f-aa00-4c676125458e)
+<img src="https://github.com/MEC402/ChemVR/assets/10590011/d2264a75-9c94-479f-aa00-4c676125458e" align="center" width="50%">
 
 
 It's best to use the headset inside and seated.  A library study room is an effective place to use the headset.
