@@ -27,6 +27,9 @@ In order to comfortably use the headset for training you need to do the followin
 * Turn on the headset and put it on your head and adjust the headstrap to fit.
 * * the power button is on the right side of the headset and the volume control is on the bottom of the headset.
 * Establish the **Guardian** - the Oculus uses a **Guardian** system that establishes a safe working space around the user.  It is simplest to use the stationary boundary in a seated position.  You should be prompted at startup to establish the **guardian** boundaries.
+<img src="https://github.com/MEC402/ChemVR/assets/10590011/f063715a-0891-497a-9560-220ec55948c1" align="center" width="50%">
+
+
 
 For a more thorough introductory video of how to configure the headset you can see the Oculus Headset launch instructions at this link: [USC Faculty Guide to Meta Quest 2](https://www.youtube.com/watch?v=W_TP7IdUqQU)
 
@@ -34,7 +37,7 @@ For a more thorough introductory video of how to configure the headset you can s
 ## Launch the Chemistry App
 
 After firing up the headset and establishing the guardian you should be taken to the primary screen of the VR system.  Along the bottom is a control bar with settings and app launching icons.  The Chemistry Trainer Launch icon should be located along the right side of the control bar.  Simply use a VR controller to select it and start it up.
-![7urf7hjagvz61](https://github.com/MEC402/ChemVR/assets/10590011/4ff43cda-2722-4105-b1cf-01e65150021d)
+<img src="https://github.com/MEC402/ChemVR/assets/10590011/4ff43cda-2722-4105-b1cf-01e65150021d" width="50%" align="center">
 
 This should take you to the start page of Glove Hygiene Trainer.
 
