@@ -34,6 +34,7 @@ For a more thorough introductory video of how to configure the headset you can s
 ## Launch the Chemistry App
 
 After firing up the headset and establishing the guardian you should be taken to the primary screen of the VR system.  Along the bottom is a control bar with settings and app launching icons.  The Chemistry Trainer Launch icon should be located along the right side of the control bar.  Simply use a VR controller to select it and start it up.
+![7urf7hjagvz61](https://github.com/MEC402/ChemVR/assets/10590011/4ff43cda-2722-4105-b1cf-01e65150021d)
 
 This should take you to the start page of Glove Hygiene Trainer.
 
