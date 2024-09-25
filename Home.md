@@ -30,6 +30,7 @@ Individual jumpto links
 
 ## VR Instructions
 
+* [[HowTo Setup]] Instruction on how to setup your headset for ChemiSphere.
 * [[HowTo Start]] instructions on how to enter and launch the modules in a VR headset.
 * [[TechnicalNotes]] Technical Notes for System Operators
 
