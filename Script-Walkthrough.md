@@ -53,6 +53,11 @@ The tutorial teaches the user how to user the controller to interact with the sc
 
 ## Using the Controller Buttons - in sequence
 
+* How to get help
+* How to access the Main Menu
+* How to skip tasks
+* How to toggle Task display
+
 ## Navigating the Scene with the Joysticks
 
 * How to move in the space
