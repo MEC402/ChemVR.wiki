@@ -75,11 +75,36 @@ The tutorial teaches the user how to user the controller to interact with the sc
 * Glassware location
 * Titration equipment location.
 
+* Press the X button to go to the Main Menu to begin a training environment.
+
 
 ## Glove Hygiene
 
+Sequence of tasks for the Glove Hygiene lesson
+
+* Put on your safety goggles, gloves, and lab coat
+* Collect the titration material
+* Mount and assemble the titration device.
+* Pour the chemical into the titration device.
+* Titrate out the required amount of titration.
+* Congratulations you have completed the Titration experiment.
+* Press the B button to display the areas that you touched with your gloves.
+* Press the X button to go to the Main Menu for the next trainer.
+
+
 ## Glassware Instruction
+
+Sequence of tasks for the Glassware instruction lesson
+
+
+* Press the X button to go to the Main Menu for the next trainer.
 
 ## Detecting Chemical Change
 
+Sequence of tasks for the Chemical Change lesson
+
+* Press the X button to go to the Main Menu for the next trainer.
+
 ## Exiting the App at the end
+
+Once you have finished the lesson you may Exit the app via the Main Menu or using the Meta button.
