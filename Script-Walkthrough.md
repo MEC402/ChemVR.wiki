@@ -84,8 +84,11 @@ Sequence of tasks for the Glove Hygiene lesson
 
 * Put on your safety goggles, gloves, and lab coat
 * Collect the titration material
+* Phone Interruption happens here
 * Mount and assemble the titration device.
+* Coffee break could happen here - consider.
 * Pour the chemical into the titration device.
+* Printer Jam interruption happens here.
 * Titrate out the required amount of titration.
 * Congratulations you have completed the Titration experiment.
 * Press the B button to display the areas that you touched with your gloves.
@@ -96,12 +99,15 @@ Sequence of tasks for the Glove Hygiene lesson
 
 Sequence of tasks for the Glassware instruction lesson
 
+* Put on your safety goggles, gloves, and lab coat
 
 * Press the X button to go to the Main Menu for the next trainer.
 
 ## Detecting Chemical Change
 
 Sequence of tasks for the Chemical Change lesson
+
+* Put on your safety goggles, gloves, and lab coat
 
 * Press the X button to go to the Main Menu for the next trainer.
 
