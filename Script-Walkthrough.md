@@ -28,8 +28,12 @@ Chemisphere provides two menus for user support:
 
 * The user launches the ChemiSphere app from the Oculus Home screen.
 * The user sees the ChemiSphere splash screen as the app is loaded.
+%%%Insert Splash Screen Image here%%%
+
 * Once the app is launched the user will see the Help Menu with clear instructions on how to get started.
-%%%%%Image of Help Menu goes here***
+
+%%%%Image of Help Menu goes here***
+
 * From the startup Help Menu the user proceeds to the Main Menu to start training.
 * The User may access the Help Menu  by pressing the Hamburger button on the left controller at any time.
 
@@ -43,9 +47,29 @@ Chemisphere provides two menus for user support:
   * Start Chemical Change training
   * Exit - leave the trainer.
 
-
-
 ## Tutorial
+
+The tutorial teaches the user how to user the controller to interact with the scene and shows the user where chemical equipment is located in the laboratory.  The location of equipment in the lab should match the actual locations in the real world laboratory.
+
+## Using the Controller Buttons - in sequence
+
+## Navigating the Scene with the Joysticks
+
+* How to move in the space
+* How to pick up items in the space
+* How to put on safety gear
+* How to answer a phone call.
+
+### Finding Equipment in the laboratory
+
+* Safety gear
+* Main office
+* Glove station
+* Glassware station
+* Change station
+* Glassware location
+* Titration equipment location.
+
 
 ## Glove Hygiene
 
