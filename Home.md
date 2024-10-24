@@ -12,7 +12,7 @@ The codebase is based off of a past Unity Glove Hygiene training environment bui
 
 ## Training Environments
 
-* [Script Walkthrough]
+* [[Script Walkthrough]]
 
 In this Unity project there are three different training environments
 
