@@ -18,10 +18,10 @@ Throughout the experiment you will be guided by on-screen instructions that give
 
 ## Helpful notes
 
-* After you have followed the link you need to click one in the WebGL window to trigger the start of the trainor.
+* After you have followed the link you need to click once in the WebGL window to trigger the start of the trainer.
 * It is a good idea to walk around the environment and find the office, trash can, and glassware.
 * when you need to mount the pipette click with the mouse on the holder at the center of the mount.
-* When you need to mount the funnel to the top of the pipette you click on the center of the mount not the top.
+* When you need to mount the funnel to the top of the pipette you click on the center of the mount not the top of the pipette.
 
 ## Keyboard Controls
 
