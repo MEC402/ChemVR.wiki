@@ -7,6 +7,12 @@ This is the Wiki for the Chemistry XR Undergraduate Training Virtual Environment
 This is a Unity based extended reality chemistry training virtual environment system.
 The codebase is based off of a past Unity Glove Hygiene training environment built mostly by Kenny Miller as an undergraduate at Boise State University.
 
+
+User Instruction 
+
+* [[WebGL Instructions]]
+* [[Quest3 Instructions]]
+
 ## Development Documents
 
 
