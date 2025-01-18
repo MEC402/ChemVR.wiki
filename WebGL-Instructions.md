@@ -31,4 +31,4 @@ Throughout the experiment you will be guided by on-screen instructions that give
 * R key and release to switch to rotate mode for objects you have picked up.
 * F key to use a special object that you have picked up, like a phone or coffee.
 * Esc key to pause and open the help menu.
-* Tab key to show or hide the in-trainor instructions.
+* Tab key to show or hide the in-trainer instructions.
