@@ -20,7 +20,7 @@ Throughout the experiment you will be guided by on-screen instructions that give
 * You should perform the exercise standing up with a clear space around you.  Sitting down is more difficult.
 * Do the Tutorial first and learn where the buttons are on the controllers.  If you learn the buttons and controls the trainer is much easier to navigate.
 * It is a good idea to navigate around the environment and find the office, trash can, and glassware.
-* You need to put gloves on EACH hand individual with the left and right controllers.
+* You need to put gloves on EACH hand individually with the left and right controllers.
 
 ## Controllers 
 
