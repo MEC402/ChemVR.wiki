@@ -5,11 +5,11 @@ These instructions will help you get started on learning about glove hygiene by 
 You can launch the glove hygiene trainer by going to the following web link from a laptop or desktop system:
 https://mec402.boisestate.edu/chemvr/webgl/
 
-In order to complete the Glove Hygiene exercise you will perform a pipetting experience within the trainor.
+In order to complete the Glove Hygiene exercise you will perform a pipetting experience within the trainer.
 You need to complete the following broad activities within the trainer:
 
 * Look around the environment and find the pipette, glassware, and pipette station.
-* Put on goggles, labcoat, and gloves within the trainor.
+* Put on goggles, lab coat, and gloves within the trainer.
 * Assemble the pipette and mix a colorless solution with a colored solution.
 * record your results from this onto a paper on another table.
 
