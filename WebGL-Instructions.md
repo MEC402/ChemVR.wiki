@@ -22,6 +22,7 @@ Throughout the experiment you will be guided by on-screen instructions that give
 * It is a good idea to walk around the environment and find the office, trash can, and glassware.
 * when you need to mount the pipette click with the mouse on the holder at the center of the mount.
 * When you need to mount the funnel to the top of the pipette you click on the center of the mount not the top of the pipette.
+* If you stand too close to the workbench it can interfere in placing objects in the scene.  Don't be afraid to move around or to try again.
 
 ## Keyboard Controls
 
