@@ -1,5 +1,7 @@
 Hello, and welcome to the Quest 3 Glove Hygiene User Instructions.
 
+**Do Not Attempt to Walk Around in the Headset!!**
+
 These instructions will help you get started on learning about glove hygiene by using the Quest 3 Glove Hygiene trainer.
 
 You can launch the Quest Glove Hygiene trainer by donning the Quest 3 headset and clicking on the Chemispher app in the bar at the bottom of the screen.
@@ -18,6 +20,7 @@ Throughout the experiment you will be guided by on-screen instructions that give
 ## Helpful notes
 
 * You should perform the exercise standing up with a clear space around you.  Sitting down is more difficult.
+* Do Not Attempt to Walk around when in the VR headset!!
 * Do the Tutorial first and learn where the buttons are on the controllers.  If you learn the buttons and controls the trainer is much easier to navigate.
 * It is a good idea to navigate around the environment and find the office, trash can, and glassware.
 * You need to put gloves on EACH hand individually with the left and right controllers.
