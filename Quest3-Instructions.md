@@ -3,6 +3,7 @@ Hello, and welcome to the Quest 3 Glove Hygiene User Instructions.
 **Do Not Attempt to Walk Around in the Headset!!**
 
 These instructions will help you get started on learning about glove hygiene by using the Quest 3 Glove Hygiene trainer.
+Read through these instructions before you don the headset and start the trainer.
 
 You can launch the Quest Glove Hygiene trainer by donning the Quest 3 headset and clicking on the Chemisphere app in the bar at the bottom of the screen.
 
@@ -24,6 +25,8 @@ Throughout the experiment you will be guided by on-screen instructions that give
 * Do the Tutorial first and learn where the buttons are on the controllers.  If you learn the buttons and controls the trainer is much easier to navigate.
 * It is a good idea to navigate around the environment and find the office, trash can, and glassware.
 * You need to put gloves on EACH hand individually with the left and right controllers.
+* Take your time and explore the laboratory and practice with the controls to get comfortable with them.
+* The stopcock on the pipette is open - close it before pouring liquids into it.
 
 ## Controllers 
 
@@ -32,8 +35,8 @@ It helps a lot to learn where the A/X buttons are located on the controllers.
 
 * Teleport around the lab space with the left trigger.
 * Pick up objects with 'Grips' on the sides of the controllers - not the triggers on the front.
-* Open the office door with the 'Grip' and not the triggers.
-* 
+* Open the office door with the 'Grip' and not the triggers. 
+* You can if you want to change the navigation method but it is not recommended.  Many people get nauseous with free movement walking in VR.  Please be careful if you choose to switch.  Teleportation navigation tends to have the least motion sickness for users. 
 
 ## Simple Controller Diagram
 
