@@ -4,7 +4,7 @@ Hello, and welcome to the Quest 3 Glove Hygiene User Instructions.
 
 These instructions will help you get started on learning about glove hygiene by using the Quest 3 Glove Hygiene trainer.
 
-You can launch the Quest Glove Hygiene trainer by donning the Quest 3 headset and clicking on the Chemispher app in the bar at the bottom of the screen.
+You can launch the Quest Glove Hygiene trainer by donning the Quest 3 headset and clicking on the Chemisphere app in the bar at the bottom of the screen.
 
 In order to complete the Glove Hygiene exercise you will perform a pipetting experience within the trainer.
 You need to complete the following broad activities within the trainer:
