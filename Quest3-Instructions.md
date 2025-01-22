@@ -2,6 +2,10 @@ Hello, and welcome to the Quest 3 Glove Hygiene User Instructions.
 
 **Do Not Attempt to Walk Around in the Headset!!**
 
+You can now watch a video of the Glove Hygiene experiment in the VR trainer on youtube:
+[Video of Glove Hygiene Trainer](https://youtu.be/W_8Qzg_u_1c)
+
+
 These instructions will help you get started on learning about glove hygiene by using the Quest 3 Glove Hygiene trainer.
 Read through these instructions before you don the headset and start the trainer.
 
@@ -44,4 +48,3 @@ It helps a lot to learn where the A/X buttons are located on the controllers.
 ![image](https://github.com/user-attachments/assets/d53875ef-fed4-42c1-8577-4e6f13a8a8e4)
 
 
-[Video of Glove Hygiene Trainer](https://youtu.be/W_8Qzg_u_1c)
