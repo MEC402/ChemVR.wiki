@@ -42,3 +42,6 @@ It helps a lot to learn where the A/X buttons are located on the controllers.
 ## Simple Controller Diagram
 
 ![image](https://github.com/user-attachments/assets/d53875ef-fed4-42c1-8577-4e6f13a8a8e4)
+
+
+[Video of Glove Hygiene Trainer](https://youtu.be/W_8Qzg_u_1c)
