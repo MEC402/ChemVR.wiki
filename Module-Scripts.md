@@ -7,6 +7,7 @@ This page contains the step by steps for each learning module:
   * Chemical resistant gloves
   * Closed-toed shoes 
   * If applicable, tie your hair back
+* WHAT SHOULD SOMEONE SEE?
 * Gather materials for the lab.
   * 3 250mLvolumetric flasks, 1 graduated cylinder 100mL, 1 glass stir rod, 1 volumetric pipette 10mL, small weigh boat with paper, 1 scoopula, copper sulfate, paper towels
   * Inspect the glassware for cracks, chips. 
