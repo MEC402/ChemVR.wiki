@@ -37,6 +37,26 @@ This page contains the step by steps for each learning module:
 * Remove gloves and wash hands thoroughly.
 
 
+
+## Physical and Chemical Change: 
+1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
+1. Collect 50mL of DI water into graduated cylinder.
+1. Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
+1. Fold up sugar in weigh paper and add to empty beaker. Pour in 50mL water into beaker.
+1. Stir with glass rod. Solution is clear and transparent.
+1. Student is prompted with question: Is this a chemical change? Yes or no?
+
+1. Gather 1 250mL beaker, 1 glass stir rod, 2 volumetric pipettes. Stock Containers of CrCl3, NaOH, and H2O2. 
+1. Weigh out 2g of CrCl3 (Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
+1. Set up 2 volumetric pipettes with a bulb on top.
+1. Draw up 25mL of NaOH (clear, transparent liquid) stock solution and place into beaker.
+1. Mix with a glass stir rod. Color changes forming green solid clumps and the liquid is light green tinted.
+1. Draw up 25mL of H2O2 stock solution in a new volumetric pipette and transfer into the beaker. Mix with a glass stir rod. Color changes from green to dark blue with fizzy bubbles on top.
+1. Student is prompted with a question: Is this a chemical change? Yes or no?
+1. Student places the beaker of solution on a hot plate. Student turns the dial to ON, level 3 on the hot plate. Liquid slowly boils and vapor comes off top of the beaker. 
+1. Student is prompted with a question: Is this a chemical change? Yes or no?
+
+
 # Chemical Change Module
 
 * Color changing 
@@ -58,24 +78,6 @@ This page contains the step by steps for each learning module:
     * Add stopper
     * Then, shake the flask vigorously so that air dissolves in the solution.
     * The colour will change to blue and will fade back to colourless over about 30 seconds.
-
-## Physical and Chemical Change: 
-1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
-1. Collect 50mL of DI water into graduated cylinder.
-1. Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
-1. Fold up sugar in weigh paper and add to empty beaker. Pour in 50mL water into beaker.
-1. Stir with glass rod. Solution is clear and transparent.
-1. Student is prompted with question: Is this a chemical change? Yes or no?
-
-1. Gather 1 250mL beaker, 1 glass stir rod, 2 volumetric pipettes. Stock Containers of CrCl3, NaOH, and H2O2. 
-1. Weigh out 2g of CrCl3 (Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
-1. Set up 2 volumetric pipettes with a bulb on top.
-1. Draw up 25mL of NaOH (clear, transparent liquid) stock solution and place into beaker.
-1. Mix with a glass stir rod. Color changes forming green solid clumps and the liquid is light green tinted.
-1. Draw up 25mL of H2O2 stock solution in a new volumetric pipette and transfer into the beaker. Mix with a glass stir rod. Color changes from green to dark blue with fizzy bubbles on top.
-1. Student is prompted with a question: Is this a chemical change? Yes or no?
-1. Student places the beaker of solution on a hot plate. Student turns the dial to ON, level 3 on the hot plate. Liquid slowly boils and vapor comes off top of the beaker. 
-1. Student is prompted with a question: Is this a chemical change? Yes or no?
 
 
 # Extra Notes:
