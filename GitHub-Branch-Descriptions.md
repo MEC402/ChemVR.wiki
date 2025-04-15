@@ -20,8 +20,6 @@
 
 * **origin/WebGL**--
 * **origin/WebGL-Build**
-* **WebGL-Fix** --
-* **WebGL-Testing** --
 
 ***
 * **origin/2022-LTS-conversion** --
