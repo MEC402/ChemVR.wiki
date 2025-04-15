@@ -1,29 +1,42 @@
+# PRIMARY
 * **Main**-- official and tested project ready for use. **_Up to date with Dev as of 01.23.25._**
 * **Dev**-- all recent changes are to be merged here for testing as a whole and then pushed to main.
 
 ***
+# Current Active Dev Branches
 
 * **GlasswareAndChemChangeDev**--A dev branch where changes from both chem change & glassware scenes are merged into for combined testing **_ChemChangeScene_New merged 4/15/25, Conflicts from Glassware-Scenario_**
+
 * **chemChangeScene_New**-- where the chem change tasks are being worked on
+
 * **Glassware-Scenario**-- where the glassware tasks are being worked on
-* **LocomotionDebug**-- clone of Dev with modifications from OpenXR_LocomotionDev. **_Merged into Dev branch on 1.17.25._**
-* **OpenXR_LocomotionDev**-- modification of current player character utilizing teleportation and snap rotation locomotion (has bug that prevents scenes from being playable)
-* **LocomotionDev**-- rebuild of the player using the Meta all-in-one SDK
 
 ***
-
-* **VR-Sound-Update** --
-* **dev**
-* **startMenu**--
-
-***
+# WebGL Specific Dev Branches
 
 * **origin/WebGL**--
 * **origin/WebGL-Build**
 
 ***
+# _"Origin"_ Branches with Unknown Use
+
 * **origin/2022-LTS-conversion** --
 * **origin/LocomotionPackagesDev**--
 * **origin/scdev**--
 * **origin/StartMenu**--
 * **origin/task-system-alpha** --
+
+***
+# Old Dev Branches
+
+* **VR-Sound-Update** --
+
+* **dev**
+
+* **startMenu**--
+
+* **LocomotionDebug**-- clone of Dev with modifications from OpenXR_LocomotionDev. **_Merged into Dev branch on 1.17.25._**
+
+* **OpenXR_LocomotionDev**-- modification of current player character utilizing teleportation and snap rotation locomotion (has bug that prevents scenes from being playable)
+
+* **LocomotionDev**-- rebuild of the player using the Meta all-in-one SDK
