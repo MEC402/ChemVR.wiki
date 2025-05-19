@@ -48,7 +48,7 @@ This page contains the step by steps for each learning module:
 1. Student is prompted with question: Is this a chemical change? Yes or no?
 
 1. Gather 1 250mL beaker, 1 glass stir rod, 2 volumetric pipettes. Stock Containers of CrCl3, NaOH, and H2O2. 
-1. Weigh out 2g of CrCl3 (Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
+1. Weigh out 2g of CrCl3 (Chromium(III) chloride; Dark green crystalline dry flakes)on weigh paper on analytical balance. Fold paper and dump into an empty beaker.
 1. Set up 2 volumetric pipettes with a bulb on top.
 1. Draw up 25mL of NaOH (clear, transparent liquid) stock solution and place into beaker.
 1. Mix with a glass stir rod. Color changes forming green solid clumps and the liquid is light green tinted.
