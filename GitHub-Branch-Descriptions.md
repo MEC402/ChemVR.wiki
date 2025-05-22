@@ -1,6 +1,6 @@
 # PRIMARY
-* **Main**-- official and tested project ready for use. **_Up to date with Dev as of 01.23.25._**
-* **Dev**-- all recent changes are to be merged here for testing as a whole and then pushed to main.
+* **Main**-- a working backup copy of the project. One version behind the latest test release for the purposes of having a working backup of the project to rely on. **_Up to date with Dev version from 05.21.25._**
+* **Dev**-- all recent changes are to be merged here for testing as a whole and then pushed to the meta account as the most recent version (bugs may be found in this version). Main should be one version behind dev. 
 
 ***
 # Current Active Dev Branches
