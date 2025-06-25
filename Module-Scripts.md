@@ -207,5 +207,5 @@ occurring in an experiment in progress.
 * CuSO4 :: Copper Sulfate :: Blue
 * C6H12O6 :: Glucose :: White
 * CrCl3 :: Chromium Chloride :: Custom Color Green(Solid Only)
-* H2O2 :: Hydrogen Peroxide :: Custom Color Light Blue?
+* H2O2 :: Hydrogen Peroxide :: Clear & Transparent
 
