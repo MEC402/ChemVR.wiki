@@ -39,7 +39,7 @@ This page contains the step by steps for each learning module:
 
 
 
-## Physical and Chemical Change: 
+# Physical and Chemical Change: 
 1. Gather 1 250mL beaker, 1 100mL graduated cylinder, 1 glass stir rod . Stock Container of sugar (C6H12O6). 
 1. Collect 50mL of DI water into graduated cylinder.
 1. Configure balance. Add weigh paper to analytical balance and tare to 0.000g. Weigh out 2g of sugar.
@@ -58,7 +58,7 @@ This page contains the step by steps for each learning module:
 1. Student is prompted with a question: Is this a chemical change? Yes or no?
 
 
-# Chemical Change Module
+## Chemical Change Module
 
 * Color changing 
   * Methylene Blue experiment 
@@ -207,3 +207,6 @@ occurring in an experiment in progress.
 * CuSO4 :: Copper Sulfate :: Blue
 * C6H12O6 :: Glucose :: White
 * CrCl3 :: Chromium Chloride :: Custom Color Green(Solid Only)
+* H2O2 :: Hydrogen Peroxide :: Custom Color Light Blue?
+
+
