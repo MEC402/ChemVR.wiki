@@ -197,4 +197,13 @@ Chemical Change
 ● Students will be able to recognize signs of a chemical change
 occurring in an experiment in progress.
 
+***
 
+# Chemicals list (formulas, names, and associated color)
+
+* H2O :: Water :: Cyan
+* HCl :: HydroChloric Acid :: Grey
+* NaOH :: Sodium Hydroxide :: Yellow
+* CuSO4 :: Copper Sulfate :: Blue
+* C6H12O6 :: Glucose :: White
+* CrCl3 :: Chromium Chloride :: Custom Color Green(Solid Only)
