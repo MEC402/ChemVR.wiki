@@ -5,7 +5,7 @@
 ***
 # Current Active Dev Branches
 
-* **GlasswareAndChemChangeDev**--A dev branch where changes from both chem change & glassware scenes are merged into for combined testing **_ChemChangeScene_New merged 7/11/25_**
+* **GlasswareAndChemChangeDev**--A dev branch where changes from both chem change & glassware scenes are merged into for combined testing **_ChemChangeScene_New & Glassware-Scenario merged 7/11/25_**
 
 * **chemChangeScene_New**-- where the chem change tasks are being worked on
 
