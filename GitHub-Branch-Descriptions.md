@@ -1,11 +1,11 @@
 # PRIMARY
-* **Main**-- a working backup copy of the project. One version behind the latest test release for the purposes of having a working backup of the project to rely on. **_Up to date with Dev version from 05.21.25._**
+* **Main**-- a working backup copy of the project. One version behind the latest test release for the purposes of having a working backup of the project to rely on. **_Up to date with Dev version from 07.11.25._**
 * **Dev**-- all recent changes are to be merged here for testing as a whole and then pushed to the meta account as the most recent version (bugs may be found in this version). Main should be one version behind dev. 
 
 ***
 # Current Active Dev Branches
 
-* **GlasswareAndChemChangeDev**--A dev branch where changes from both chem change & glassware scenes are merged into for combined testing **_ChemChangeScene_New merged 4/15/25, Conflicts from Glassware-Scenario_**
+* **GlasswareAndChemChangeDev**--A dev branch where changes from both chem change & glassware scenes are merged into for combined testing **_ChemChangeScene_New merged 7/11/25_**
 
 * **chemChangeScene_New**-- where the chem change tasks are being worked on
 
