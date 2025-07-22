@@ -5,13 +5,13 @@
 ***
 # Current Active Dev Branches
 
-* **GlasswareAndChemChangeDev**--A dev branch where changes from both chem change & glassware scenes are merged into for combined testing **_ChemChangeScene_New & Glassware-Scenario merged 7/11/25_** -- _Retired_ NO LONGER IN USE, SEE MODULEDEV --
+* _Retired_ **GlasswareAndChemChangeDev**--A dev branch where changes from both chem change & glassware scenes are merged into for combined testing --  NO LONGER IN USE, SEE MODULEDEV --
 
-* **ModuleDev**-- any changes for module testing are completed here. merges from Zack's, chemChangeScene_New & Glassware-Scenario_New are merged into here
+* **ModuleDev**-- any changes for module testing are completed here. merges from Zack's, chemChangeScene_New & Glassware-Scenario_New are merged into here **_Most recent merge: 7/21/25_ Branches: ChemChangeScene(retired), ZackTestBranch**
 
 * **chemChangeScene_New**-- where the chem change tasks are being worked on
 
-* **Glassware-Scenario**-- where the glassware tasks are being worked on _Retired_
+* _Retired_ **Glassware-Scenario**-- where the glassware tasks are being worked on 
 
 * **Glassware-Scenario**-- where the glassware tasks are being worked on
 
