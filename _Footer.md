@@ -1,1 +1,1 @@
-## [Chemistry XR Project Splash Page](https://cs.boisestate.edu/~scutchin/chemxr)
+## [Chemistry XR Project TOC](https://github.com/MEC402/ChemVR/wiki/Fall-2025-Table-Of-Contents-for-Chemistry-XR)
