@@ -4,7 +4,7 @@ This page is a short jumping off point for access to essential jumping off point
 Come here to find the link to the information that you need when working on the project.
 
 * Student Resources
-* * Project Introduction
+** Project Introduction
 * * Chemistry VR Training Video
 * * WebGL training video
 * * WebGL Launch link 
