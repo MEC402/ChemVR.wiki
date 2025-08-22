@@ -7,7 +7,7 @@ Come here to find the link to the information that you need when working on the 
   * Project Introduction
   * Chemistry VR Training Video [VR Tutorial Video](https://mec402.boisestate.edu/chemvr/ChemVR-GlasswareModuleVR-Video.mp4)
   * WebGL training video
-  * WebGL Launch link 
+  * WebGL Launch link [WebGL Glassware](https://mec402.boisestate.edu/chemvr/glassware/)
   * Instructions to go do the Quest3 VR exercise
   * Detailed documentation about the Quest3 headsets.
   * Student Troubleshooting notes
