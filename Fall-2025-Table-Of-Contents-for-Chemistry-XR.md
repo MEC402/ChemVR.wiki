@@ -1,5 +1,15 @@
-This page is a short jumping off point for access to essential jumping off points for the Fall 2025 Chemistry VR Training module.
-Come here to find the link to the information that you need when working on the project.
+This page is a short jumping off point for for the Fall 2025 Chemistry Immersion Training module.
+Come here to find the links to the information that you need when working on the module.
+
+Students who participate in this training module will either do the exercise using a Oculus Quest 3 Virtual Reality headset
+or will perform the exercise using a WebGL Virtual Environment within a Web Browser on a computer workstation.
+You class instructor should have already told you which tool you will use for the module.
+
+Below are links to the necessary documentation, videos, and directions for completing the Glassware Module.
+
+For both modules it is recommended that your read the Project Description, read the instructions for your specific tool,
+watch the Video Tutorial for your module and then perform the Module using either a Quest 3 headset, or WebGL browser as specific by your instructor.
+
 
 * Student Resources
   * Project Introduction
