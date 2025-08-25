@@ -1,8 +1,6 @@
-# Welcome to the Meta Quest 3 Documentation Hub
-
 This page provides essential resources for students who will be using Meta Quest 3 headsets for performing the exercises that are part of the Glassware Module. 
 
-Students are recommended to read the detailed documentation and watch the video tutorials before they begin to perform the exercises.
+Students are encouraged to watch the video tutorial for the Glassware module and are suggested to read the detailed documentation before they begin to perform the exercises.
 
 ## Essential links:
 * To set up the headset, read [ How to set up your Meta Quest 3 ](https://www.meta.com/help/quest/10004693912934783/) 
