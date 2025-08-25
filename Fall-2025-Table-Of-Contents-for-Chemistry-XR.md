@@ -31,8 +31,7 @@ The one thing that will help you the most to complete the module is to watch the
 
 * Essential Deadlines
 
-  * Aug 25th - glassware module to be ready for student use.
-  * Aug 29th - last possible day to make finalizing changes in module and documentation.
+  * August 30th - USC Students will be able to start their experiments.
 
 * Detailed Documentation
   * How to get started with the Quest3
