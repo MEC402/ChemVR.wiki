@@ -1,6 +1,6 @@
 ## Welcome to the Immersive Chemistry Laboratory Training project.  
 
-The Immersive Chemistry Training project is an National Science Foundation funded project to study the benefits to undergraduate Chemistry Majors receiving virtual training in immersive environments prior to actual training in a physical chemistry laboratory.
+The Immersive Chemistry Training project is a National Science Foundation funded project to study the benefits to undergraduate Chemistry Majors receiving virtual training in immersive environments prior to actual training in a physical chemistry laboratory.
 
 The project has three different virtual environment modules that are being used to study immersion:
 
