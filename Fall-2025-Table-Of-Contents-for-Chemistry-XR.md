@@ -14,13 +14,13 @@ The one thing that will help you the most to complete the module is to watch the
 
 
 * Student Resources
-  * Read the [[Project Introduction]] to get a handle on the project and module.
-  * Chemistry VR Training Video [VR Tutorial Video](https://mec402.boisestate.edu/chemvr/ChemVR-GlasswareModuleVR-Video.mp4)
-  * WebGL training video [WebGL Tutorial Video](https://drive.google.com/file/d/1xDVupLIc6kI6OqWoTPntWx8O1j6IBM7i/view?usp=drive_link)
-  * WebGL Launch link [WebGL Glassware](https://mec402.boisestate.edu/chemvr/glassware/)
-  * Instructions to go do the Quest3 VR exercise
-  * Detailed documentation about the Quest3 headsets.
-  * Student Troubleshooting notes
+  * Read the [[Project Introduction]] to get a handle on the project and module exercise.
+  * Watch This Chemistry VR Training Video [VR Tutorial Video](https://mec402.boisestate.edu/chemvr/ChemVR-GlasswareModuleVR-Video.mp4)
+  * Watch this WebGL training video [WebGL Tutorial Video](https://drive.google.com/file/d/1xDVupLIc6kI6OqWoTPntWx8O1j6IBM7i/view?usp=drive_link)
+  * Start the WebGL experiment at this WebGL Launch link [WebGL Glassware](https://mec402.boisestate.edu/chemvr/glassware/)
+  * Instructions to go do the [[Quest3 VR]] exercise
+  * Visit this link for a detailed introduction to the [[Meta Quest 3]] headset.
+  * Check the [[Troubleshooting]] page if you are having problems.
 
 * Library and Tech staff Resources
   * Library Staff Instructions
