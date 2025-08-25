@@ -7,7 +7,7 @@ Your class instructor should have already told you which version you will use fo
 
 Below are links to the documentation, directions, and videos for completing the Glassware Module.
 
-For both modules it is recommended that your read the Project Description, read the instructions for your specific tool,
+For both modules it is recommended that you read the Project Description, read the instructions for your specific tool,
 watch the Video Tutorial for your module and then perform the Module using either a Quest 3 headset, or WebGL browser as specified by your instructor.
 
 The one thing that will help you the most to complete the module is to watch the video for your specific version.
