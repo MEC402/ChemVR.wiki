@@ -13,7 +13,13 @@ The initial results of the Spring 2025 demonstrated that students benefited from
 ## Experiment descriptions
 
 Students who volunteer to participate in the project will be divided into two groups.  One group will perform simulated Chemistry Laboratory training in the Quest 3 virtual reality headset.  The other group will perform simulated Chemistry laboratory training in a WebGL Browser based simulation environments.  Students will respond to questionnaires before and after performing the training to measure their experiences in the learning environments.
- 
+
+Students participating in the Quest 3 experiment will go to the USC Science Library and use Quest 3 headsets they check out.  
+When performing the experiment in the Quest 3 headset do not walk around in the space. There is no need to do so and it can sometimes cause Nausea and physical collisions. 
+
+Students participating in the WebGL Browser experiment can perform the experiment from their desktop or laptop computers. 
+For those students doing the WebGL experiment it is very important to be using a physical mouse when doing the experiment.
+It is extremely difficult to complete the experiment with only a trackpad.
 
 
 
