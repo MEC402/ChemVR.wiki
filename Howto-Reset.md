@@ -1,4 +1,4 @@
-# Quest 3 Setup Guide: Factory Reset and Master Meta Account Configuration
+# Quest 3: Factory Reset and Master Meta Account Configuration
 
 ## Overview
 
