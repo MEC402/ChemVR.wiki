@@ -1,19 +1,3 @@
-# Conversation Export - Quest 3 Reset & Meta Account Setup Guide
-
-## System Instructions
-
-
-
-*Exported on Invalid Date*
-
-## USER
-
-can you write a github compatible markdown document that explains how to reset a quest 3 and how to add a master meta account to the quest 3 headset via the alexa app on a mobile phone?
-
----
-
-## ASSISTANT
-
 # Quest 3 Setup Guide: Factory Reset and Master Meta Account Configuration
 
 ## Overview
