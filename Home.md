@@ -42,6 +42,7 @@ Individual jumpto links
 ## VR Instructions
 
 * [[Howto Reset]] the Quest 3 headset and set the master account for the headset.
+* [[Master Accounts] list of master meta accounts already created.
 
 * [[HowTo Setup]] Instruction on how to setup your headset for ChemiSphere.
 * [[HowTo Start]] instructions on how to enter and launch the modules in a VR headset.
